@@ -45,3 +45,6 @@ bin/
 .DS_Store
 ### Receipt tracker runtime data ###
 /data/
+
+### Local SDK configuration ###
+local.properties
